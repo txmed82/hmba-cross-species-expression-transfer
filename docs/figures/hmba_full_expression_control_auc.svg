@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="26" font-family="Arial" font-size="18" font-weight="700">Full-expression transfer AUC vs controls</text>
+<line x1="86" y1="324" x2="808" y2="324" stroke="#1f2937"/>
+<line x1="86" y1="42" x2="86" y2="324" stroke="#1f2937"/>
+<line x1="81" y1="324.0" x2="808" y2="324.0" stroke="#e5e7eb"/>
+<text x="74" y="328.0" text-anchor="end" font-family="Arial" font-size="12">0.0</text>
+<line x1="81" y1="183.0" x2="808" y2="183.0" stroke="#e5e7eb"/>
+<text x="74" y="187.0" text-anchor="end" font-family="Arial" font-size="12">0.5</text>
+<line x1="81" y1="42.0" x2="808" y2="42.0" stroke="#e5e7eb"/>
+<text x="74" y="46.0" text-anchor="end" font-family="Arial" font-size="12">1.0</text>
+<rect x="158.3" y="76.3" width="28.0" height="247.7" fill="#047857"/>
+<rect x="190.3" y="199.9" width="28.0" height="124.1" fill="#9ca3af"/>
+<rect x="222.3" y="141.4" width="28.0" height="182.6" fill="#f59e0b"/>
+<rect x="254.3" y="183.5" width="28.0" height="140.5" fill="#dc2626"/>
+<text x="206.3" y="358" text-anchor="middle" font-family="Arial" font-size="11">CaH_vs_STH</text>
+<rect x="399.0" y="74.4" width="28.0" height="249.6" fill="#047857"/>
+<rect x="431.0" y="224.4" width="28.0" height="99.6" fill="#9ca3af"/>
+<rect x="463.0" y="147.1" width="28.0" height="176.9" fill="#f59e0b"/>
+<rect x="495.0" y="181.4" width="28.0" height="142.6" fill="#dc2626"/>
+<text x="447.0" y="358" text-anchor="middle" font-family="Arial" font-size="11">CaT_vs_STH</text>
+<rect x="639.7" y="88.8" width="28.0" height="235.2" fill="#047857"/>
+<rect x="671.7" y="195.5" width="28.0" height="128.5" fill="#9ca3af"/>
+<rect x="703.7" y="137.2" width="28.0" height="186.8" fill="#f59e0b"/>
+<rect x="735.7" y="179.2" width="28.0" height="144.8" fill="#dc2626"/>
+<text x="687.7" y="358" text-anchor="middle" font-family="Arial" font-size="11">CaT_vs_STH</text>
+<rect x="86" y="392" width="12" height="12" fill="#047857"/>
+<text x="104" y="402" font-family="Arial" font-size="12">true</text>
+<rect x="236" y="392" width="12" height="12" fill="#9ca3af"/>
+<text x="254" y="402" font-family="Arial" font-size="12">source shuffle</text>
+<rect x="386" y="392" width="12" height="12" fill="#f59e0b"/>
+<text x="404" y="402" font-family="Arial" font-size="12">total expr</text>
+<rect x="536" y="392" width="12" height="12" fill="#dc2626"/>
+<text x="554" y="402" font-family="Arial" font-size="12">target shuffle</text>
+</svg>

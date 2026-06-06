@@ -1,0 +1,51 @@
+{
+  "approved_claim": "ABC HMBA full-expression readouts support seed-robust human-macaque basal-ganglia ROI transfer, especially caudate-vs-subthalamic contrasts, after marker-gene exclusion and donor/ROI negative controls.",
+  "evidence_checks": [
+    {
+      "check": "publication_candidate_package",
+      "evidence": "package decision is hmba_full_expression_publication_candidate_package",
+      "status": "passed"
+    },
+    {
+      "check": "manuscript_result_draft",
+      "evidence": "manuscript result draft exists",
+      "status": "passed"
+    },
+    {
+      "check": "passed_pairs",
+      "evidence": "3 promoted pairs passed controls",
+      "status": "passed"
+    },
+    {
+      "check": "seed_robustness",
+      "evidence": "10 seeds tested",
+      "status": "passed"
+    },
+    {
+      "check": "target_roi_shuffle_negative_control",
+      "evidence": "all promoted pairs have zero target ROI-label shuffle candidates",
+      "status": "passed"
+    },
+    {
+      "check": "marker_gene_exclusion",
+      "evidence": "marker-seed genes were excluded from full-expression validation",
+      "status": "passed"
+    },
+    {
+      "check": "claim_scope_limitation",
+      "evidence": "draft explicitly states this is not a trained neural foundation model result",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "This is not a trained neural foundation model result; it is a cross-species molecular/anatomical transfer result using source-selected full-expression readouts.",
+    "The promoted result is currently human-macaque basal ganglia, with strongest support for caudate-vs-subthalamic ROI transfers; it should be framed as an HMBA cell-atlas transfer finding rather than as behavioral neural decoding.",
+    "The current manuscript material is a results draft and figure-caption package, not a complete arXiv manuscript."
+  ],
+  "next_action": "Assemble the complete HMBA-focused arXiv manuscript skeleton.",
+  "summary": {
+    "blockers": [],
+    "claim_ready": true,
+    "decision": "hmba_claim_audit_passed"
+  }
+}

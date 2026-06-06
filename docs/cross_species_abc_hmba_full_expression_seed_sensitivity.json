@@ -1,0 +1,346 @@
+{
+  "target_claim": "ABC HMBA full aligned-expression human/macaque basal ganglia ROI transfer",
+  "feature_family": "source_selected_high_variance_full_expression_excluding_marker_panel",
+  "summary": {
+    "decision": "seed_robust_full_expression_candidate",
+    "n_seeds": 10,
+    "n_seed_reports": 10,
+    "robust_candidate_pairs": [
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    ],
+    "robust_candidate_roi_pairs": [
+      "CaH_vs_STH",
+      "CaT_vs_STH"
+    ],
+    "per_seed_candidates": [
+      {
+        "seed": 0,
+        "n_candidates": 8
+      },
+      {
+        "seed": 1,
+        "n_candidates": 9
+      },
+      {
+        "seed": 2,
+        "n_candidates": 6
+      },
+      {
+        "seed": 3,
+        "n_candidates": 9
+      },
+      {
+        "seed": 4,
+        "n_candidates": 9
+      },
+      {
+        "seed": 5,
+        "n_candidates": 10
+      },
+      {
+        "seed": 6,
+        "n_candidates": 7
+      },
+      {
+        "seed": 7,
+        "n_candidates": 8
+      },
+      {
+        "seed": 8,
+        "n_candidates": 8
+      },
+      {
+        "seed": 9,
+        "n_candidates": 8
+      }
+    ]
+  },
+  "seed_reports": [
+    {
+      "seed": 0,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 8,
+        "candidate_pairs": [
+          "Human_CaB_vs_GPe_full->Macaque_CaB_vs_GPe_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_NAC_full->Human_GPe_vs_NAC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaB_vs_GPe",
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_0.json"
+    },
+    {
+      "seed": 1,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 9,
+        "candidate_pairs": [
+          "Human_CaH_vs_GPi_full->Macaque_CaH_vs_GPi_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_NAC_full->Macaque_GPe_vs_NAC_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_NAC_full->Human_GPe_vs_NAC_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_1.json"
+    },
+    {
+      "seed": 2,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 6,
+        "candidate_pairs": [
+          "Human_CaH_vs_GPi_full->Macaque_CaH_vs_GPi_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_2.json"
+    },
+    {
+      "seed": 3,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 9,
+        "candidate_pairs": [
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_NAC_full->Macaque_GPe_vs_NAC_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaB_vs_GPe_full->Human_CaB_vs_GPe_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaB_vs_GPe",
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_3.json"
+    },
+    {
+      "seed": 4,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 9,
+        "candidate_pairs": [
+          "Human_CaH_vs_GPi_full->Macaque_CaH_vs_GPi_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaB_vs_GPe_full->Human_CaB_vs_GPe_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_NAC_full->Human_GPe_vs_NAC_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaB_vs_GPe",
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_4.json"
+    },
+    {
+      "seed": 5,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 10,
+        "candidate_pairs": [
+          "Human_CaH_vs_GPi_full->Macaque_CaH_vs_GPi_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_NAC_full->Macaque_GPe_vs_NAC_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaB_vs_GPe_full->Human_CaB_vs_GPe_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_NAC_full->Human_GPe_vs_NAC_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaB_vs_GPe",
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_5.json"
+    },
+    {
+      "seed": 6,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 7,
+        "candidate_pairs": [
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_6.json"
+    },
+    {
+      "seed": 7,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 8,
+        "candidate_pairs": [
+          "Human_CaH_vs_GPi_full->Macaque_CaH_vs_GPi_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_NAC_full->Macaque_GPe_vs_NAC_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_7.json"
+    },
+    {
+      "seed": 8,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 8,
+        "candidate_pairs": [
+          "Human_CaB_vs_GPe_full->Macaque_CaB_vs_GPe_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaH_vs_GPi_full->Human_CaH_vs_GPi_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaB_vs_GPe",
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_8.json"
+    },
+    {
+      "seed": 9,
+      "summary": {
+        "decision": "full_expression_candidate",
+        "n_roi_pairs": 6,
+        "n_pairs": 12,
+        "n_candidates": 8,
+        "candidate_pairs": [
+          "Human_CaH_vs_GPi_full->Macaque_CaH_vs_GPi_full",
+          "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+          "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+          "Human_GPe_vs_PuC_full->Macaque_GPe_vs_PuC_full",
+          "Macaque_CaH_vs_STH_full->Human_CaH_vs_STH_full",
+          "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+          "Macaque_GPe_vs_NAC_full->Human_GPe_vs_NAC_full",
+          "Macaque_GPe_vs_PuC_full->Human_GPe_vs_PuC_full"
+        ],
+        "candidate_roi_pairs": [
+          "CaH_vs_GPi",
+          "CaH_vs_STH",
+          "CaT_vs_STH",
+          "GPe_vs_NAC",
+          "GPe_vs_PuC"
+        ],
+        "next_action": "Run seed sensitivity and donor/ROI negative controls for full-expression HMBA candidates."
+      },
+      "path": "docs/cross_species_abc_hmba_full_expression_seed_sensitivity/seed_9.json"
+    }
+  ]
+}

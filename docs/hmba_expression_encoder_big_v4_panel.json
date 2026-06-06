@@ -1,0 +1,120 @@
+{
+  "ablation_summary": {
+    "all_pairs_candidate_run_labels": [
+      "big_v1",
+      "big_v3_donor_roi_contrastive",
+      "big_v4_donor_roi_contrastive_within_roi_species"
+    ],
+    "best_run_label": "big_v1",
+    "rows": [
+      {
+        "embedding_dim": 64,
+        "hidden_dim": 256,
+        "n_candidates": 1,
+        "n_genes": 512,
+        "n_pairs": 3,
+        "run_label": null
+      },
+      {
+        "embedding_dim": 128,
+        "hidden_dim": 512,
+        "n_candidates": 2,
+        "n_genes": 1024,
+        "n_pairs": 3,
+        "run_label": "ablation_mid_1024g_128d"
+      },
+      {
+        "embedding_dim": 256,
+        "hidden_dim": 1024,
+        "n_candidates": 3,
+        "n_genes": 2048,
+        "n_pairs": 3,
+        "run_label": "big_v1"
+      },
+      {
+        "embedding_dim": 256,
+        "hidden_dim": 1024,
+        "n_candidates": 3,
+        "n_genes": 2048,
+        "n_pairs": 3,
+        "run_label": "big_v3_donor_roi_contrastive"
+      },
+      {
+        "embedding_dim": 256,
+        "hidden_dim": 1024,
+        "n_candidates": 3,
+        "n_genes": 2048,
+        "n_pairs": 3,
+        "run_label": "big_v4_donor_roi_contrastive_within_roi_species"
+      }
+    ]
+  },
+  "big_report": {
+    "candidate_pairs": [
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    ],
+    "decision": "embedding_transfer_candidate",
+    "n_candidates": 3,
+    "n_pairs": 3
+  },
+  "controls_summary": {
+    "decision": "representation_control_candidate",
+    "n_pairs": 3,
+    "n_passed_pairs": 3,
+    "passed_pairs": [
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    ]
+  },
+  "full_expression_comparison": [
+    {
+      "delta_embedding_minus_full_expression": 0.02659,
+      "embedding_auc": 0.904821,
+      "embedding_decision": "candidate",
+      "full_expression_auc": 0.878231,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full"
+    },
+    {
+      "delta_embedding_minus_full_expression": 0.02966,
+      "embedding_auc": 0.914786,
+      "embedding_decision": "candidate",
+      "full_expression_auc": 0.885126,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full"
+    },
+    {
+      "delta_embedding_minus_full_expression": 0.009954,
+      "embedding_auc": 0.844068,
+      "embedding_decision": "candidate",
+      "full_expression_auc": 0.834114,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    }
+  ],
+  "seed_summary": {
+    "candidate_counts_by_pair": {
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full": 10,
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full": 10,
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full": 10
+    },
+    "decision": "seed_robust_representation_candidate",
+    "mean_auc_by_pair": {
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full": 0.8810709111111112,
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full": 0.9042416222222223,
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full": 0.8463306444444443
+    },
+    "n_seeds": 10,
+    "robust_candidate_pairs": [
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    ]
+  },
+  "summary": {
+    "decision": "representation_second_paper_candidate",
+    "next_action": "Draft the representation-model follow-up preprint.",
+    "paper_ready": true
+  },
+  "target_claim": "A learned HMBA expression representation preserves the full-expression human-macaque transfer benchmark."
+}

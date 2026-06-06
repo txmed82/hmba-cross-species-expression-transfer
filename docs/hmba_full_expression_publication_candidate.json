@@ -1,0 +1,174 @@
+{
+  "methods_snapshot": {
+    "excluded_marker_genes": [
+      "AQP4",
+      "PLP1",
+      "SLC17A6",
+      "PTPRC",
+      "DRD1",
+      "DRD2",
+      "SLC32A1"
+    ],
+    "feature_family": "source_selected_high_variance_full_expression_excluding_marker_panel",
+    "negative_controls": [
+      "source donor held out",
+      "target ROI labels shuffled within donor",
+      "selected-gene total expression control"
+    ],
+    "seed_robustness": "candidate pair must recur across every tested seed"
+  },
+  "pair_table": [
+    {
+      "balanced_target_improvement": 0.773,
+      "delta_vs_shuffle": 0.43831999999999993,
+      "delta_vs_total": 0.23074699999999992,
+      "donor_fold_candidate_fraction": 1.0,
+      "donor_fold_max_true_auc": 0.8710995555555555,
+      "donor_fold_mean_true_auc": 0.8630685777777778,
+      "donor_fold_min_true_auc": 0.847932,
+      "donor_folds": 10,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "roi_pair": "CaH_vs_STH",
+      "target_shuffle_candidate_count": 0,
+      "target_shuffle_max_true_auc": 0.4983071111111111,
+      "top_selected_genes": [
+        "KCNIP4",
+        "ST18",
+        "GPC5",
+        "FGF14",
+        "RBFOX1",
+        "ROBO2",
+        "SNTG1",
+        "CSMD1",
+        "DGKB",
+        "LRRTM4"
+      ],
+      "validation_shuffle_auc": 0.43991075,
+      "validation_total_auc": 0.64748375,
+      "validation_true_auc": 0.87823075
+    },
+    {
+      "balanced_target_improvement": 0.7495,
+      "delta_vs_shuffle": 0.53195875,
+      "delta_vs_total": 0.25783750000000005,
+      "donor_fold_candidate_fraction": 0.875,
+      "donor_fold_max_true_auc": 0.8785253333333334,
+      "donor_fold_mean_true_auc": 0.8637859444444443,
+      "donor_fold_min_true_auc": 0.8421177777777777,
+      "donor_folds": 8,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "target_shuffle_candidate_count": 0,
+      "target_shuffle_max_true_auc": 0.5055537777777778,
+      "top_selected_genes": [
+        "KCNIP4",
+        "FGF14",
+        "RBFOX1",
+        "OPCML",
+        "ST18",
+        "LRRTM4",
+        "CSMD1",
+        "SNTG1",
+        "PLCB1",
+        "RIMS2"
+      ],
+      "validation_shuffle_auc": 0.353167,
+      "validation_total_auc": 0.62728825,
+      "validation_true_auc": 0.88512575
+    },
+    {
+      "balanced_target_improvement": 0.825,
+      "delta_vs_shuffle": 0.37838375,
+      "delta_vs_total": 0.17154825000000007,
+      "donor_fold_candidate_fraction": 1.0,
+      "donor_fold_max_true_auc": 0.8392475555555555,
+      "donor_fold_mean_true_auc": 0.8305544761904761,
+      "donor_fold_min_true_auc": 0.8209946666666667,
+      "donor_folds": 7,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "target_shuffle_candidate_count": 0,
+      "target_shuffle_max_true_auc": 0.5136466666666667,
+      "top_selected_genes": [
+        "RBFOX1",
+        "PDE10A",
+        "NRXN3",
+        "GPC5",
+        "CNTNAP2",
+        "RYR2",
+        "FGF14",
+        "ROBO2",
+        "KCNIP4",
+        "NRG1"
+      ],
+      "validation_shuffle_auc": 0.45573025,
+      "validation_total_auc": 0.66256575,
+      "validation_true_auc": 0.834114
+    }
+  ],
+  "seed_table": [
+    {
+      "n_candidates": 8,
+      "seed": 0
+    },
+    {
+      "n_candidates": 9,
+      "seed": 1
+    },
+    {
+      "n_candidates": 6,
+      "seed": 2
+    },
+    {
+      "n_candidates": 9,
+      "seed": 3
+    },
+    {
+      "n_candidates": 9,
+      "seed": 4
+    },
+    {
+      "n_candidates": 10,
+      "seed": 5
+    },
+    {
+      "n_candidates": 7,
+      "seed": 6
+    },
+    {
+      "n_candidates": 8,
+      "seed": 7
+    },
+    {
+      "n_candidates": 8,
+      "seed": 8
+    },
+    {
+      "n_candidates": 8,
+      "seed": 9
+    }
+  ],
+  "source_artifacts": {
+    "controls": "/Users/colin/Desktop/Projects/anatomical-neural-fm/docs/cross_species_abc_hmba_full_expression_controls.json",
+    "seed_sensitivity": "/Users/colin/Desktop/Projects/anatomical-neural-fm/docs/cross_species_abc_hmba_full_expression_seed_sensitivity.json",
+    "validation": "/Users/colin/Desktop/Projects/anatomical-neural-fm/docs/cross_species_abc_hmba_full_expression_validation.json"
+  },
+  "summary": {
+    "decision": "hmba_full_expression_publication_candidate_package",
+    "n_passed_pairs": 3,
+    "n_robust_pairs": 3,
+    "n_seeds": 10,
+    "next_action": "Draft the HMBA result section and assemble manuscript figures around these package tables.",
+    "passed_pairs": [
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    ],
+    "robust_pairs": [
+      "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full"
+    ]
+  },
+  "target_claim": "Human-macaque basal-ganglia ROI identity transfers across species from source-selected full HMBA expression features after marker-gene exclusion."
+}

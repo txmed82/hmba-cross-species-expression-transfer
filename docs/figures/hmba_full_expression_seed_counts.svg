@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24" y="24" font-family="Arial" font-size="18" font-weight="700">Seed robustness: candidate count per seed</text>
+<line x1="64" y1="306" x2="696" y2="306" stroke="#1f2937"/>
+<line x1="64" y1="36" x2="64" y2="306" stroke="#1f2937"/>
+<rect x="72.0" y="99.6" width="47.2" height="206.4" fill="#2563eb"/>
+<text x="95.6" y="93.6" text-anchor="middle" font-family="Arial" font-size="12">8</text>
+<text x="95.6" y="330" text-anchor="middle" font-family="Arial" font-size="12">0</text>
+<rect x="135.2" y="73.8" width="47.2" height="232.2" fill="#2563eb"/>
+<text x="158.8" y="67.8" text-anchor="middle" font-family="Arial" font-size="12">9</text>
+<text x="158.8" y="330" text-anchor="middle" font-family="Arial" font-size="12">1</text>
+<rect x="198.4" y="151.2" width="47.2" height="154.8" fill="#2563eb"/>
+<text x="222.0" y="145.2" text-anchor="middle" font-family="Arial" font-size="12">6</text>
+<text x="222.0" y="330" text-anchor="middle" font-family="Arial" font-size="12">2</text>
+<rect x="261.6" y="73.8" width="47.2" height="232.2" fill="#2563eb"/>
+<text x="285.2" y="67.8" text-anchor="middle" font-family="Arial" font-size="12">9</text>
+<text x="285.2" y="330" text-anchor="middle" font-family="Arial" font-size="12">3</text>
+<rect x="324.8" y="73.8" width="47.2" height="232.2" fill="#2563eb"/>
+<text x="348.4" y="67.8" text-anchor="middle" font-family="Arial" font-size="12">9</text>
+<text x="348.4" y="330" text-anchor="middle" font-family="Arial" font-size="12">4</text>
+<rect x="388.0" y="48.0" width="47.2" height="258.0" fill="#2563eb"/>
+<text x="411.6" y="42.0" text-anchor="middle" font-family="Arial" font-size="12">10</text>
+<text x="411.6" y="330" text-anchor="middle" font-family="Arial" font-size="12">5</text>
+<rect x="451.2" y="125.4" width="47.2" height="180.6" fill="#2563eb"/>
+<text x="474.8" y="119.4" text-anchor="middle" font-family="Arial" font-size="12">7</text>
+<text x="474.8" y="330" text-anchor="middle" font-family="Arial" font-size="12">6</text>
+<rect x="514.4" y="99.6" width="47.2" height="206.4" fill="#2563eb"/>
+<text x="538.0" y="93.6" text-anchor="middle" font-family="Arial" font-size="12">8</text>
+<text x="538.0" y="330" text-anchor="middle" font-family="Arial" font-size="12">7</text>
+<rect x="577.6" y="99.6" width="47.2" height="206.4" fill="#2563eb"/>
+<text x="601.2" y="93.6" text-anchor="middle" font-family="Arial" font-size="12">8</text>
+<text x="601.2" y="330" text-anchor="middle" font-family="Arial" font-size="12">8</text>
+<rect x="640.8" y="99.6" width="47.2" height="206.4" fill="#2563eb"/>
+<text x="664.4" y="93.6" text-anchor="middle" font-family="Arial" font-size="12">8</text>
+<text x="664.4" y="330" text-anchor="middle" font-family="Arial" font-size="12">9</text>
+</svg>

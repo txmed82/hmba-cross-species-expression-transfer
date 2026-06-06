@@ -1,0 +1,65 @@
+{
+  "ranked": [
+    {
+      "control_report": "docs/hmba_expression_encoder_big_v4_donor_roi_contrastive_within_roi_species_controls.json",
+      "label": "big_v4_within_roi_species",
+      "score": {
+        "control_fraction": 1.0,
+        "macaque_to_human_donor_fraction": 1.0,
+        "nominal_fraction": 1.0,
+        "target_shuffle_candidates": 0
+      },
+      "train_report": "docs/hmba_expression_encoder_big_v4_donor_roi_contrastive_within_roi_species.json"
+    },
+    {
+      "control_report": "docs/hmba_expression_encoder_big_v3_donor_roi_contrastive_controls.json",
+      "label": "big_v3_donor_roi_contrastive",
+      "score": {
+        "control_fraction": 1.0,
+        "macaque_to_human_donor_fraction": 0.8571428571428571,
+        "nominal_fraction": 1.0,
+        "target_shuffle_candidates": 0
+      },
+      "train_report": "docs/hmba_expression_encoder_big_v3_donor_roi_contrastive.json"
+    },
+    {
+      "control_report": "docs/hmba_expression_encoder_big_v1_controls.json",
+      "label": "big_v1",
+      "score": {
+        "control_fraction": 0.6666666666666666,
+        "macaque_to_human_donor_fraction": 0.5714285714285714,
+        "nominal_fraction": 1.0,
+        "target_shuffle_candidates": 0
+      },
+      "train_report": "docs/hmba_expression_encoder_big_v1.json"
+    },
+    {
+      "control_report": "docs/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w003_controls.json",
+      "label": "species_reg_w003",
+      "score": {
+        "control_fraction": 0.6666666666666666,
+        "macaque_to_human_donor_fraction": 0.5714285714285714,
+        "nominal_fraction": 1.0,
+        "target_shuffle_candidates": 0
+      },
+      "train_report": "docs/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w003.json"
+    },
+    {
+      "control_report": "docs/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w001_controls.json",
+      "label": "species_reg_w001",
+      "score": {
+        "control_fraction": 0.6666666666666666,
+        "macaque_to_human_donor_fraction": 0.42857142857142855,
+        "nominal_fraction": 1.0,
+        "target_shuffle_candidates": 0
+      },
+      "train_report": "docs/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w001.json"
+    }
+  ],
+  "summary": {
+    "decision": "paper_ready_model_selected",
+    "n_candidates": 5,
+    "selected_label": "big_v4_within_roi_species"
+  },
+  "target_claim": "Select the strongest HMBA expression encoder checkpoint by nominal and control evidence."
+}

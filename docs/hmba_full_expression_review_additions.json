@@ -1,0 +1,249 @@
+{
+  "feature_count_rows": [
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.20511849999999998,
+      "n_genes": 128,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "roi_pair": "CaH_vs_STH",
+      "source_frozen_auc": 0.883943,
+      "true_centered_auc": 0.883943
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.22277975000000005,
+      "n_genes": 256,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "roi_pair": "CaH_vs_STH",
+      "source_frozen_auc": 0.8909405,
+      "true_centered_auc": 0.8909405
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.23074699999999992,
+      "n_genes": 512,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "roi_pair": "CaH_vs_STH",
+      "source_frozen_auc": 0.87823075,
+      "true_centered_auc": 0.87823075
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.27139375,
+      "n_genes": 1024,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "roi_pair": "CaH_vs_STH",
+      "source_frozen_auc": 0.8777155,
+      "true_centered_auc": 0.8777155
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.19000175000000008,
+      "n_genes": 128,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.87499625,
+      "true_centered_auc": 0.87499625
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.237591,
+      "n_genes": 256,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.89365425,
+      "true_centered_auc": 0.89365425
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.25783750000000005,
+      "n_genes": 512,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.88512575,
+      "true_centered_auc": 0.88512575
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.29354800000000003,
+      "n_genes": 1024,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.87061675,
+      "true_centered_auc": 0.87061675
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.14334400000000003,
+      "n_genes": 128,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.82981275,
+      "true_centered_auc": 0.82981275
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.16523175,
+      "n_genes": 256,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.84080175,
+      "true_centered_auc": 0.84080175
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.17154825000000007,
+      "n_genes": 512,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.834114,
+      "true_centered_auc": 0.834114
+    },
+    {
+      "decision": "candidate",
+      "delta_vs_total": 0.18214700000000006,
+      "n_genes": 1024,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+      "roi_pair": "CaT_vs_STH",
+      "source_frozen_auc": 0.8254725,
+      "true_centered_auc": 0.8254725
+    }
+  ],
+  "feature_count_summary": {
+    "1024": {
+      "mean_auc": 0.8579349166666667,
+      "mean_delta_vs_total": 0.24902958333333336,
+      "n_candidates": 3,
+      "n_pairs": 3
+    },
+    "128": {
+      "mean_auc": 0.8629173333333333,
+      "mean_delta_vs_total": 0.17948808333333335,
+      "n_candidates": 3,
+      "n_pairs": 3
+    },
+    "256": {
+      "mean_auc": 0.8751321666666666,
+      "mean_delta_vs_total": 0.2085341666666667,
+      "n_candidates": 3,
+      "n_pairs": 3
+    },
+    "512": {
+      "mean_auc": 0.8658235,
+      "mean_delta_vs_total": 0.22004425000000002,
+      "n_candidates": 3,
+      "n_pairs": 3
+    }
+  },
+  "primary_rows": [
+    {
+      "composition_proxy": {
+        "source_frozen_minus_target_centroid_auc": 0.23003649999999998,
+        "target_centroid_auc": 0.64819425,
+        "target_pseudobulk_centroid_auc": 0.92
+      },
+      "decision": "candidate",
+      "delta_vs_shuffle": 0.43831999999999993,
+      "delta_vs_total": 0.23074699999999992,
+      "delta_vs_total_ci": {
+        "ci_high": 0.24733292706707272,
+        "ci_low": 0.2136200154452644,
+        "delta": 0.23074699999999992,
+        "n_bootstrap": 200
+      },
+      "n_eval_samples": 4000,
+      "n_genes": 512,
+      "n_train_samples": 4000,
+      "pair": "Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full",
+      "pca_knn_auc": 0.895564875,
+      "roi_pair": "CaH_vs_STH",
+      "shuffle_auc": 0.43991075,
+      "source_frozen_auc": 0.87823075,
+      "source_frozen_auc_ci": {
+        "auc": 0.87823075,
+        "ci_high": 0.8858097630608635,
+        "ci_low": 0.8676304863706721,
+        "n_bootstrap": 200
+      },
+      "source_minus_target_only_auc": -0.022760749999999996,
+      "target_only_donor_heldout_auc": 0.9009915,
+      "total_expression_auc": 0.64748375
+    },
+    {
+      "composition_proxy": {
+        "source_frozen_minus_target_centroid_auc": 0.256513,
+        "target_centroid_auc": 0.62861275,
+        "target_pseudobulk_centroid_auc": 0.9666666666666667
+      },
+      "decision": "candidate",
+      "delta_vs_shuffle": 0.53195875,
+      "delta_vs_total": 0.25783750000000005,
+      "delta_vs_total_ci": {
+        "ci_high": 0.277371141813282,
+        "ci_low": 0.24111697440047322,
+        "delta": 0.25783750000000005,
+        "n_bootstrap": 200
+      },
+      "n_eval_samples": 4000,
+      "n_genes": 512,
+      "n_train_samples": 4000,
+      "pair": "Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full",
+      "pca_knn_auc": 0.887047375,
+      "roi_pair": "CaT_vs_STH",
+      "shuffle_auc": 0.353167,
+      "source_frozen_auc": 0.88512575,
+      "source_frozen_auc_ci": {
+        "auc": 0.88512575,
+        "ci_high": 0.8944233154407432,
+        "ci_low": 0.8754062073063189,
+        "n_bootstrap": 200
+      },
+      "source_minus_target_only_auc": -0.010544249999999922,
+      "target_only_donor_heldout_auc": 0.89567,
+      "total_expression_auc": 0.62728825
+    },
+    {
+      "composition_proxy": {
+        "source_frozen_minus_target_centroid_auc": 0.17121175,
+        "target_centroid_auc": 0.66290225,
+        "target_pseudobulk_centroid_auc": 0.9761904761904762
+      },
+      "decision": "candidate",
+      "delta_vs_shuffle": 0.37838375,
+      "delta_vs_total": 0.17154825000000007,
+      "delta_vs_total_ci": {
+        "ci_high": 0.1885160321267417,
+        "ci_low": 0.1566939172948681,
+        "delta": 0.17154825000000007,
+        "n_bootstrap": 200
+      },
+      "n_eval_samples": 4000,
+      "n_genes": 512,
+      "n_train_samples": 4000,
+      "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+      "pca_knn_auc": 0.8526625,
+      "roi_pair": "CaT_vs_STH",
+      "shuffle_auc": 0.45573025,
+      "source_frozen_auc": 0.834114,
+      "source_frozen_auc_ci": {
+        "auc": 0.834114,
+        "ci_high": 0.8458307542761437,
+        "ci_low": 0.8230323847978285,
+        "n_bootstrap": 200
+      },
+      "source_minus_target_only_auc": -0.02716525000000003,
+      "target_only_donor_heldout_auc": 0.86127925,
+      "total_expression_auc": 0.66256575
+    }
+  ],
+  "summary": {
+    "bootstrap_ci": true,
+    "composition_proxy": true,
+    "decision": "review_additions_complete",
+    "feature_count_robustness": true,
+    "n_pairs": 3,
+    "pca_knn_integration_baseline": true,
+    "target_only_baseline": true
+  },
+  "target_claim": "Reviewer-requested baselines and uncertainty for HMBA full-expression transfer."
+}

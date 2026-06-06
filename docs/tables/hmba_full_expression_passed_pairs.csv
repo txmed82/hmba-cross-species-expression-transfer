@@ -1,0 +1,4 @@
+pair,roi_pair,validation_true_auc,validation_shuffle_auc,validation_total_auc,delta_vs_shuffle,delta_vs_total,balanced_target_improvement,donor_folds,donor_fold_candidate_fraction,donor_fold_mean_true_auc,donor_fold_min_true_auc,donor_fold_max_true_auc,target_shuffle_candidate_count,target_shuffle_max_true_auc,top_selected_genes
+Human_CaH_vs_STH_full->Macaque_CaH_vs_STH_full,CaH_vs_STH,0.878231,0.439911,0.647484,0.43832,0.230747,0.773,10,1,0.863069,0.847932,0.8711,0,0.498307,KCNIP4;ST18;GPC5;FGF14;RBFOX1;ROBO2;SNTG1;CSMD1;DGKB;LRRTM4
+Human_CaT_vs_STH_full->Macaque_CaT_vs_STH_full,CaT_vs_STH,0.885126,0.353167,0.627288,0.531959,0.257838,0.7495,8,0.875,0.863786,0.842118,0.878525,0,0.505554,KCNIP4;FGF14;RBFOX1;OPCML;ST18;LRRTM4;CSMD1;SNTG1;PLCB1;RIMS2
+Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full,CaT_vs_STH,0.834114,0.45573,0.662566,0.378384,0.171548,0.825,7,1,0.830554,0.820995,0.839248,0,0.513647,RBFOX1;PDE10A;NRXN3;GPC5;CNTNAP2;RYR2;FGF14;ROBO2;KCNIP4;NRG1

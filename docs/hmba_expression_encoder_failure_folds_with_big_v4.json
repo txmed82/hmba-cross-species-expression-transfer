@@ -1,0 +1,103 @@
+{
+  "control_reports": [
+    "docs/hmba_expression_encoder_big_v1_controls.json",
+    "docs/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w003_controls.json",
+    "docs/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w001_controls.json",
+    "docs/hmba_expression_encoder_big_v3_donor_roi_contrastive_controls.json",
+    "docs/hmba_expression_encoder_big_v4_donor_roi_contrastive_within_roi_species_controls.json"
+  ],
+  "summary": {
+    "donors": {
+      "Q19.26.010": {
+        "candidate_count": 5,
+        "mean_delta_vs_shuffle": 0.4368643333333333,
+        "mean_delta_vs_total": 0.15899464444444447,
+        "mean_true_centered_auc": 0.8105891333333334,
+        "reject_count": 0
+      },
+      "Q21.26.002": {
+        "candidate_count": 5,
+        "mean_delta_vs_shuffle": 0.4361279333333334,
+        "mean_delta_vs_total": 0.17299311111111113,
+        "mean_true_centered_auc": 0.8245876000000001,
+        "reject_count": 0
+      },
+      "Q21.26.010": {
+        "candidate_count": 3,
+        "mean_delta_vs_shuffle": 0.2460994888888889,
+        "mean_delta_vs_total": 0.14740104444444446,
+        "mean_true_centered_auc": 0.7989955333333333,
+        "reject_count": 2
+      },
+      "QM21.26.001": {
+        "candidate_count": 2,
+        "mean_delta_vs_shuffle": 0.23388102222222223,
+        "mean_delta_vs_total": 0.15714317777777778,
+        "mean_true_centered_auc": 0.8087376666666668,
+        "reject_count": 3
+      },
+      "QM21.26.003": {
+        "candidate_count": 1,
+        "mean_delta_vs_shuffle": 0.3013463111111111,
+        "mean_delta_vs_total": 0.15917128888888893,
+        "mean_true_centered_auc": 0.8107657777777778,
+        "reject_count": 4
+      },
+      "QM23.50.002": {
+        "candidate_count": 3,
+        "mean_delta_vs_shuffle": 0.3153660222222222,
+        "mean_delta_vs_total": 0.17239844444444447,
+        "mean_true_centered_auc": 0.8239929333333335,
+        "reject_count": 2
+      },
+      "QM23.50.003": {
+        "candidate_count": 5,
+        "mean_delta_vs_shuffle": 0.3059738444444445,
+        "mean_delta_vs_total": 0.16353940000000003,
+        "mean_true_centered_auc": 0.8151338888888888,
+        "reject_count": 0
+      }
+    },
+    "n_runs": 5,
+    "pair": "Macaque_CaT_vs_STH_full->Human_CaT_vs_STH_full",
+    "run_rows": [
+      {
+        "checkpoint": "models/hmba_expression_encoder_big_v1.pt",
+        "n_donor_fold_candidates": 4,
+        "n_donor_folds": 7,
+        "n_target_shuffle_candidates": 0,
+        "run_index": 0
+      },
+      {
+        "checkpoint": "models/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w003.pt",
+        "n_donor_fold_candidates": 4,
+        "n_donor_folds": 7,
+        "n_target_shuffle_candidates": 0,
+        "run_index": 1
+      },
+      {
+        "checkpoint": "models/hmba_expression_encoder_big_v2_donor_balanced_species_reg_w001.pt",
+        "n_donor_fold_candidates": 3,
+        "n_donor_folds": 7,
+        "n_target_shuffle_candidates": 0,
+        "run_index": 2
+      },
+      {
+        "checkpoint": "models/hmba_expression_encoder_big_v3_donor_roi_contrastive.pt",
+        "n_donor_fold_candidates": 6,
+        "n_donor_folds": 7,
+        "n_target_shuffle_candidates": 0,
+        "run_index": 3
+      },
+      {
+        "checkpoint": "models/hmba_expression_encoder_big_v4_donor_roi_contrastive_within_roi_species.pt",
+        "n_donor_fold_candidates": 7,
+        "n_donor_folds": 7,
+        "n_target_shuffle_candidates": 0,
+        "run_index": 4
+      }
+    ],
+    "target_shuffle_clean_runs": 5
+  },
+  "target_claim": "Identify donor-heldout failure modes for HMBA frozen expression embeddings."
+}

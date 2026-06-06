@@ -1,0 +1,1652 @@
+{
+  "target_claim": "ABC HMBA aligned human/macaque basal ganglia ROI transfer from marker expression",
+  "feature_family": "seven_marker_expression_plus_marker_total_control",
+  "controls": {
+    "label_shuffle": true,
+    "total_expression_control": true,
+    "donor_centered_auc": true
+  },
+  "summary": {
+    "decision": "candidate",
+    "n_roi_pairs": 91,
+    "n_pairs": 182,
+    "n_candidates": 50,
+    "candidate_pairs": [
+      "Human_CaB_vs_GPe->Macaque_CaB_vs_GPe",
+      "Human_CaB_vs_GPi->Macaque_CaB_vs_GPi",
+      "Human_CaB_vs_STH->Macaque_CaB_vs_STH",
+      "Human_CaH_vs_GPe->Macaque_CaH_vs_GPe",
+      "Human_CaH_vs_GPi->Macaque_CaH_vs_GPi",
+      "Human_CaH_vs_STH->Macaque_CaH_vs_STH",
+      "Human_CaT_vs_STH->Macaque_CaT_vs_STH",
+      "Human_GPe_vs_PuC->Macaque_GPe_vs_PuC",
+      "Human_GPe_vs_PuPV->Macaque_GPe_vs_PuPV",
+      "Human_GPi_vs_NAC->Macaque_GPi_vs_NAC",
+      "Human_GPi_vs_PuC->Macaque_GPi_vs_PuC",
+      "Human_GPi_vs_PuPV->Macaque_GPi_vs_PuPV",
+      "Human_GPi_vs_PuR->Macaque_GPi_vs_PuR",
+      "Human_NAC_vs_STH->Macaque_NAC_vs_STH",
+      "Human_NAC_vs_VeP->Macaque_NAC_vs_VeP",
+      "Human_PuC_vs_STH->Macaque_PuC_vs_STH",
+      "Human_PuPV_vs_STH->Macaque_PuPV_vs_STH",
+      "Human_PuR_vs_STH->Macaque_PuR_vs_STH",
+      "Human_PuR_vs_VeP->Macaque_PuR_vs_VeP",
+      "Human_Pu_vs_STH->Macaque_Pu_vs_STH",
+      "Macaque_CaB_vs_GPe->Human_CaB_vs_GPe",
+      "Macaque_CaB_vs_SN->Human_CaB_vs_SN",
+      "Macaque_CaB_vs_STH->Human_CaB_vs_STH",
+      "Macaque_CaH_vs_GPi->Human_CaH_vs_GPi",
+      "Macaque_CaH_vs_SN->Human_CaH_vs_SN",
+      "Macaque_CaH_vs_STH->Human_CaH_vs_STH",
+      "Macaque_CaH_vs_VeP->Human_CaH_vs_VeP",
+      "Macaque_CaT_vs_GPi->Human_CaT_vs_GPi",
+      "Macaque_CaT_vs_SN->Human_CaT_vs_SN",
+      "Macaque_CaT_vs_STH->Human_CaT_vs_STH",
+      "Macaque_GPe_vs_NAC->Human_GPe_vs_NAC",
+      "Macaque_GPe_vs_PuC->Human_GPe_vs_PuC",
+      "Macaque_GPe_vs_PuPV->Human_GPe_vs_PuPV",
+      "Macaque_GPe_vs_SN->Human_GPe_vs_SN",
+      "Macaque_GPe_vs_STH->Human_GPe_vs_STH",
+      "Macaque_GPi_vs_NAC->Human_GPi_vs_NAC",
+      "Macaque_GPi_vs_PuC->Human_GPi_vs_PuC",
+      "Macaque_GPi_vs_PuPV->Human_GPi_vs_PuPV",
+      "Macaque_GPi_vs_PuR->Human_GPi_vs_PuR",
+      "Macaque_NAC_vs_SN->Human_NAC_vs_SN",
+      "Macaque_NAC_vs_STH->Human_NAC_vs_STH",
+      "Macaque_PuC_vs_SN->Human_PuC_vs_SN",
+      "Macaque_PuC_vs_STH->Human_PuC_vs_STH",
+      "Macaque_PuC_vs_VTA->Human_PuC_vs_VTA",
+      "Macaque_PuC_vs_VeP->Human_PuC_vs_VeP",
+      "Macaque_PuPV_vs_SN->Human_PuPV_vs_SN",
+      "Macaque_PuPV_vs_STH->Human_PuPV_vs_STH",
+      "Macaque_PuPV_vs_VTA->Human_PuPV_vs_VTA",
+      "Macaque_PuR_vs_SN->Human_PuR_vs_SN",
+      "Macaque_SN_vs_VeP->Human_SN_vs_VeP"
+    ],
+    "candidate_roi_pairs": [
+      "CaB_vs_GPe",
+      "CaB_vs_GPi",
+      "CaB_vs_SN",
+      "CaB_vs_STH",
+      "CaH_vs_GPe",
+      "CaH_vs_GPi",
+      "CaH_vs_SN",
+      "CaH_vs_STH",
+      "CaH_vs_VeP",
+      "CaT_vs_GPi",
+      "CaT_vs_SN",
+      "CaT_vs_STH",
+      "GPe_vs_NAC",
+      "GPe_vs_PuC",
+      "GPe_vs_PuPV",
+      "GPe_vs_SN",
+      "GPe_vs_STH",
+      "GPi_vs_NAC",
+      "GPi_vs_PuC",
+      "GPi_vs_PuPV",
+      "GPi_vs_PuR",
+      "NAC_vs_SN",
+      "NAC_vs_STH",
+      "NAC_vs_VeP",
+      "PuC_vs_SN",
+      "PuC_vs_STH",
+      "PuC_vs_VTA",
+      "PuC_vs_VeP",
+      "PuPV_vs_SN",
+      "PuPV_vs_STH",
+      "PuPV_vs_VTA",
+      "PuR_vs_SN",
+      "PuR_vs_STH",
+      "PuR_vs_VeP",
+      "Pu_vs_STH",
+      "SN_vs_VeP"
+    ],
+    "next_action": "Run seed sensitivity and full aligned expression validation for HMBA marker candidates."
+  },
+  "datasets": [
+    {
+      "name": "Human_CaB_vs_CaH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_CaH",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_CaT",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_CaT",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_GPe",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_GPe",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_GPi",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_GPi",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_NAC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_NAC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_Pu",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_Pu",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_PuC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_PuPV",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaB_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaB_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_CaT",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_CaT",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_GPe",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_GPe",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_GPi",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_GPi",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_NAC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_NAC",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_Pu",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_Pu",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_PuC",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_PuPV",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_SN",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaH_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaH_vs_VeP",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_GPe",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_GPe",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_GPi",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_GPi",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_NAC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_NAC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_Pu",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_Pu",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_PuC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_PuPV",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_CaT_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_CaT_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_GPi",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_GPi",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_NAC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_NAC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_Pu",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_Pu",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_PuC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_PuPV",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_PuR",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_STH",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPe_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPe_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_NAC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_NAC",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_Pu",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_Pu",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_PuC",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_PuPV",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_SN",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_GPi_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_GPi_vs_VeP",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_Pu",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_Pu",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_PuC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_PuPV",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_NAC_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_NAC_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_PuC",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_PuC",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_PuPV",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_Pu_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_Pu_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuC_vs_PuPV",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuC_vs_PuPV",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuC_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuC_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuC_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuC_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuC_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuC_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuC_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuC_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuC_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuC_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuPV_vs_PuR",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuPV_vs_PuR",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuPV_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuPV_vs_SN",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuPV_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuPV_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuPV_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuPV_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuPV_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuPV_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuR_vs_SN",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuR_vs_SN",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuR_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuR_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuR_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuR_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_PuR_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_PuR_vs_VeP",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_SN_vs_STH",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_SN_vs_STH",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_SN_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_SN_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_SN_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_SN_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_STH_vs_VTA",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_STH_vs_VTA",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_STH_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_STH_vs_VeP",
+      "species": "Macaca nemestrina",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Human_VTA_vs_VeP",
+      "species": "Homo sapiens",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    },
+    {
+      "name": "Macaque_VTA_vs_VeP",
+      "species": "Macaca mulatta",
+      "n_cells": 6000,
+      "target1_fraction": 0.5
+    }
+  ],
+  "best_rows": [
+    {
+      "roi_pair": "NAC_vs_STH",
+      "pair": "Macaque_NAC_vs_STH->Human_NAC_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7490186666666667,
+      "shuffle_centered_auc": 0.425109,
+      "total_centered_auc": 0.5285893333333334,
+      "delta_vs_shuffle": 0.3239096666666667,
+      "delta_vs_total": 0.22042933333333337,
+      "target0_improved_fraction": 0.798,
+      "target1_improved_fraction": 0.7883333333333333,
+      "balanced_target_improvement": 0.7883333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuPV_vs_STH",
+      "pair": "Macaque_PuPV_vs_STH->Human_PuPV_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7173744444444444,
+      "shuffle_centered_auc": 0.4414858888888889,
+      "total_centered_auc": 0.4915069444444444,
+      "delta_vs_shuffle": 0.2758885555555555,
+      "delta_vs_total": 0.2258675,
+      "target0_improved_fraction": 0.753,
+      "target1_improved_fraction": 0.7956666666666666,
+      "balanced_target_improvement": 0.753,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPi_vs_NAC",
+      "pair": "Human_GPi_vs_NAC->Macaque_GPi_vs_NAC",
+      "decision": "candidate",
+      "true_centered_auc": 0.7959508333333334,
+      "shuffle_centered_auc": 0.6805935,
+      "total_centered_auc": 0.7035091111111111,
+      "delta_vs_shuffle": 0.11535733333333342,
+      "delta_vs_total": 0.09244172222222224,
+      "target0_improved_fraction": 0.723,
+      "target1_improved_fraction": 0.795,
+      "balanced_target_improvement": 0.723,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPi_vs_NAC",
+      "pair": "Macaque_GPi_vs_NAC->Human_GPi_vs_NAC",
+      "decision": "candidate",
+      "true_centered_auc": 0.7181451666666666,
+      "shuffle_centered_auc": 0.6012849444444445,
+      "total_centered_auc": 0.5504752777777778,
+      "delta_vs_shuffle": 0.11686022222222214,
+      "delta_vs_total": 0.16766988888888879,
+      "target0_improved_fraction": 0.7996666666666666,
+      "target1_improved_fraction": 0.6976666666666667,
+      "balanced_target_improvement": 0.6976666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "NAC_vs_STH",
+      "pair": "Human_NAC_vs_STH->Macaque_NAC_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7140432777777778,
+      "shuffle_centered_auc": 0.5026769444444444,
+      "total_centered_auc": 0.6133496111111111,
+      "delta_vs_shuffle": 0.21136633333333332,
+      "delta_vs_total": 0.10069366666666668,
+      "target0_improved_fraction": 0.814,
+      "target1_improved_fraction": 0.6896666666666667,
+      "balanced_target_improvement": 0.6896666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaT_vs_STH",
+      "pair": "Macaque_CaT_vs_STH->Human_CaT_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7106503888888889,
+      "shuffle_centered_auc": 0.4412913888888889,
+      "total_centered_auc": 0.5208655,
+      "delta_vs_shuffle": 0.26935899999999996,
+      "delta_vs_total": 0.1897848888888889,
+      "target0_improved_fraction": 0.6823333333333333,
+      "target1_improved_fraction": 0.7956666666666666,
+      "balanced_target_improvement": 0.6823333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuPV_vs_SN",
+      "pair": "Macaque_PuPV_vs_SN->Human_PuPV_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.674478,
+      "shuffle_centered_auc": 0.4787941111111111,
+      "total_centered_auc": 0.5217316666666667,
+      "delta_vs_shuffle": 0.19568388888888893,
+      "delta_vs_total": 0.15274633333333332,
+      "target0_improved_fraction": 0.753,
+      "target1_improved_fraction": 0.67,
+      "balanced_target_improvement": 0.67,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaB_vs_SN",
+      "pair": "Macaque_CaB_vs_SN->Human_CaB_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.7150405,
+      "shuffle_centered_auc": 0.6390376111111111,
+      "total_centered_auc": 0.5010496111111111,
+      "delta_vs_shuffle": 0.07600288888888884,
+      "delta_vs_total": 0.21399088888888884,
+      "target0_improved_fraction": 0.67,
+      "target1_improved_fraction": 0.74,
+      "balanced_target_improvement": 0.67,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaH_vs_STH",
+      "pair": "Human_CaH_vs_STH->Macaque_CaH_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7589431111111111,
+      "shuffle_centered_auc": 0.35210633333333335,
+      "total_centered_auc": 0.4302865,
+      "delta_vs_shuffle": 0.40683677777777777,
+      "delta_vs_total": 0.3286566111111111,
+      "target0_improved_fraction": 0.6663333333333333,
+      "target1_improved_fraction": 0.8353333333333334,
+      "balanced_target_improvement": 0.6663333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaB_vs_STH",
+      "pair": "Human_CaB_vs_STH->Macaque_CaB_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.5925521111111111,
+      "shuffle_centered_auc": 0.4517518888888889,
+      "total_centered_auc": 0.4844759444444444,
+      "delta_vs_shuffle": 0.14080022222222216,
+      "delta_vs_total": 0.10807616666666664,
+      "target0_improved_fraction": 0.6633333333333333,
+      "target1_improved_fraction": 0.693,
+      "balanced_target_improvement": 0.6633333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuC_vs_SN",
+      "pair": "Macaque_PuC_vs_SN->Human_PuC_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.7306086666666667,
+      "shuffle_centered_auc": 0.47261166666666665,
+      "total_centered_auc": 0.47692094444444444,
+      "delta_vs_shuffle": 0.25799700000000003,
+      "delta_vs_total": 0.25368772222222224,
+      "target0_improved_fraction": 0.7313333333333333,
+      "target1_improved_fraction": 0.663,
+      "balanced_target_improvement": 0.663,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPi_vs_PuPV",
+      "pair": "Macaque_GPi_vs_PuPV->Human_GPi_vs_PuPV",
+      "decision": "candidate",
+      "true_centered_auc": 0.7106131111111111,
+      "shuffle_centered_auc": 0.47943966666666665,
+      "total_centered_auc": 0.5433027777777778,
+      "delta_vs_shuffle": 0.2311734444444445,
+      "delta_vs_total": 0.16731033333333334,
+      "target0_improved_fraction": 0.8003333333333333,
+      "target1_improved_fraction": 0.653,
+      "balanced_target_improvement": 0.653,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaH_vs_GPi",
+      "pair": "Human_CaH_vs_GPi->Macaque_CaH_vs_GPi",
+      "decision": "candidate",
+      "true_centered_auc": 0.7297855555555556,
+      "shuffle_centered_auc": 0.6342972222222222,
+      "total_centered_auc": 0.4559048888888889,
+      "delta_vs_shuffle": 0.0954883333333334,
+      "delta_vs_total": 0.27388066666666666,
+      "target0_improved_fraction": 0.6506666666666666,
+      "target1_improved_fraction": 0.886,
+      "balanced_target_improvement": 0.6506666666666666,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaT_vs_SN",
+      "pair": "Macaque_CaT_vs_SN->Human_CaT_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.6253064444444445,
+      "shuffle_centered_auc": 0.5430506666666667,
+      "total_centered_auc": 0.49155683333333333,
+      "delta_vs_shuffle": 0.08225577777777782,
+      "delta_vs_total": 0.13374961111111117,
+      "target0_improved_fraction": 0.7156666666666667,
+      "target1_improved_fraction": 0.6456666666666667,
+      "balanced_target_improvement": 0.6456666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuR_vs_STH",
+      "pair": "Human_PuR_vs_STH->Macaque_PuR_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7685934444444444,
+      "shuffle_centered_auc": 0.4926171111111111,
+      "total_centered_auc": 0.46716755555555556,
+      "delta_vs_shuffle": 0.2759763333333333,
+      "delta_vs_total": 0.3014258888888889,
+      "target0_improved_fraction": 0.6426666666666667,
+      "target1_improved_fraction": 0.8886666666666667,
+      "balanced_target_improvement": 0.6426666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "NAC_vs_VeP",
+      "pair": "Human_NAC_vs_VeP->Macaque_NAC_vs_VeP",
+      "decision": "candidate",
+      "true_centered_auc": 0.5630888888888889,
+      "shuffle_centered_auc": 0.49682211111111113,
+      "total_centered_auc": 0.494781,
+      "delta_vs_shuffle": 0.06626677777777773,
+      "delta_vs_total": 0.06830788888888883,
+      "target0_improved_fraction": 0.771,
+      "target1_improved_fraction": 0.6373333333333333,
+      "balanced_target_improvement": 0.6373333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "NAC_vs_SN",
+      "pair": "Macaque_NAC_vs_SN->Human_NAC_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.6377391666666666,
+      "shuffle_centered_auc": 0.4440172777777778,
+      "total_centered_auc": 0.5064445555555556,
+      "delta_vs_shuffle": 0.19372188888888886,
+      "delta_vs_total": 0.13129461111111107,
+      "target0_improved_fraction": 0.815,
+      "target1_improved_fraction": 0.634,
+      "balanced_target_improvement": 0.634,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPi_vs_PuR",
+      "pair": "Human_GPi_vs_PuR->Macaque_GPi_vs_PuR",
+      "decision": "candidate",
+      "true_centered_auc": 0.8275807222222222,
+      "shuffle_centered_auc": 0.6780422777777778,
+      "total_centered_auc": 0.39210772222222223,
+      "delta_vs_shuffle": 0.14953844444444442,
+      "delta_vs_total": 0.435473,
+      "target0_improved_fraction": 0.926,
+      "target1_improved_fraction": 0.629,
+      "balanced_target_improvement": 0.629,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuR_vs_VeP",
+      "pair": "Human_PuR_vs_VeP->Macaque_PuR_vs_VeP",
+      "decision": "candidate",
+      "true_centered_auc": 0.5565177222222222,
+      "shuffle_centered_auc": 0.4962176111111111,
+      "total_centered_auc": 0.4804115,
+      "delta_vs_shuffle": 0.060300111111111054,
+      "delta_vs_total": 0.07610622222222219,
+      "target0_improved_fraction": 0.6223333333333333,
+      "target1_improved_fraction": 0.8293333333333334,
+      "balanced_target_improvement": 0.6223333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaB_vs_GPi",
+      "pair": "Human_CaB_vs_GPi->Macaque_CaB_vs_GPi",
+      "decision": "candidate",
+      "true_centered_auc": 0.7167496111111111,
+      "shuffle_centered_auc": 0.5855772777777778,
+      "total_centered_auc": 0.5234815555555555,
+      "delta_vs_shuffle": 0.13117233333333334,
+      "delta_vs_total": 0.1932680555555556,
+      "target0_improved_fraction": 0.6206666666666667,
+      "target1_improved_fraction": 0.7643333333333333,
+      "balanced_target_improvement": 0.6206666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPi_vs_PuR",
+      "pair": "Macaque_GPi_vs_PuR->Human_GPi_vs_PuR",
+      "decision": "candidate",
+      "true_centered_auc": 0.7227250555555556,
+      "shuffle_centered_auc": 0.6465780555555556,
+      "total_centered_auc": 0.4953288888888889,
+      "delta_vs_shuffle": 0.07614699999999996,
+      "delta_vs_total": 0.22739616666666668,
+      "target0_improved_fraction": 0.8076666666666666,
+      "target1_improved_fraction": 0.6196666666666667,
+      "balanced_target_improvement": 0.6196666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPe_vs_PuC",
+      "pair": "Human_GPe_vs_PuC->Macaque_GPe_vs_PuC",
+      "decision": "candidate",
+      "true_centered_auc": 0.6363745555555556,
+      "shuffle_centered_auc": 0.5866355555555556,
+      "total_centered_auc": 0.4405943333333333,
+      "delta_vs_shuffle": 0.04973899999999998,
+      "delta_vs_total": 0.19578022222222224,
+      "target0_improved_fraction": 0.6416666666666667,
+      "target1_improved_fraction": 0.6136666666666667,
+      "balanced_target_improvement": 0.6136666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuC_vs_STH",
+      "pair": "Human_PuC_vs_STH->Macaque_PuC_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.7020577222222222,
+      "shuffle_centered_auc": 0.6572325,
+      "total_centered_auc": 0.4430242222222222,
+      "delta_vs_shuffle": 0.04482522222222218,
+      "delta_vs_total": 0.25903349999999997,
+      "target0_improved_fraction": 0.6136666666666667,
+      "target1_improved_fraction": 0.8906666666666667,
+      "balanced_target_improvement": 0.6136666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "PuR_vs_SN",
+      "pair": "Macaque_PuR_vs_SN->Human_PuR_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.6246126666666667,
+      "shuffle_centered_auc": 0.46958577777777777,
+      "total_centered_auc": 0.46152205555555553,
+      "delta_vs_shuffle": 0.15502688888888894,
+      "delta_vs_total": 0.16309061111111117,
+      "target0_improved_fraction": 0.6086666666666667,
+      "target1_improved_fraction": 0.7546666666666667,
+      "balanced_target_improvement": 0.6086666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaH_vs_SN",
+      "pair": "Macaque_CaH_vs_SN->Human_CaH_vs_SN",
+      "decision": "candidate",
+      "true_centered_auc": 0.6880333888888889,
+      "shuffle_centered_auc": 0.4640426111111111,
+      "total_centered_auc": 0.4882778888888889,
+      "delta_vs_shuffle": 0.22399077777777776,
+      "delta_vs_total": 0.19975549999999997,
+      "target0_improved_fraction": 0.6063333333333333,
+      "target1_improved_fraction": 0.7553333333333333,
+      "balanced_target_improvement": 0.6063333333333333,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPi_vs_PuC",
+      "pair": "Human_GPi_vs_PuC->Macaque_GPi_vs_PuC",
+      "decision": "candidate",
+      "true_centered_auc": 0.8101814444444444,
+      "shuffle_centered_auc": 0.4537616666666667,
+      "total_centered_auc": 0.41668272222222225,
+      "delta_vs_shuffle": 0.3564197777777777,
+      "delta_vs_total": 0.39349872222222215,
+      "target0_improved_fraction": 0.926,
+      "target1_improved_fraction": 0.598,
+      "balanced_target_improvement": 0.598,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaB_vs_GPe",
+      "pair": "Macaque_CaB_vs_GPe->Human_CaB_vs_GPe",
+      "decision": "candidate",
+      "true_centered_auc": 0.6154938333333333,
+      "shuffle_centered_auc": 0.5590272777777778,
+      "total_centered_auc": 0.5284716666666667,
+      "delta_vs_shuffle": 0.056466555555555464,
+      "delta_vs_total": 0.08702216666666662,
+      "target0_improved_fraction": 0.6073333333333333,
+      "target1_improved_fraction": 0.598,
+      "balanced_target_improvement": 0.598,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "GPe_vs_STH",
+      "pair": "Macaque_GPe_vs_STH->Human_GPe_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.5866928333333333,
+      "shuffle_centered_auc": 0.4666498333333333,
+      "total_centered_auc": 0.49677027777777777,
+      "delta_vs_shuffle": 0.12004300000000001,
+      "delta_vs_total": 0.08992255555555556,
+      "target0_improved_fraction": 0.621,
+      "target1_improved_fraction": 0.5956666666666667,
+      "balanced_target_improvement": 0.5956666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaH_vs_STH",
+      "pair": "Macaque_CaH_vs_STH->Human_CaH_vs_STH",
+      "decision": "candidate",
+      "true_centered_auc": 0.6987153888888888,
+      "shuffle_centered_auc": 0.4855585,
+      "total_centered_auc": 0.5205043333333333,
+      "delta_vs_shuffle": 0.21315688888888884,
+      "delta_vs_total": 0.1782110555555555,
+      "target0_improved_fraction": 0.592,
+      "target1_improved_fraction": 0.8826666666666667,
+      "balanced_target_improvement": 0.592,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    },
+    {
+      "roi_pair": "CaT_vs_GPi",
+      "pair": "Macaque_CaT_vs_GPi->Human_CaT_vs_GPi",
+      "decision": "candidate",
+      "true_centered_auc": 0.6785828888888888,
+      "shuffle_centered_auc": 0.511539,
+      "total_centered_auc": 0.5071322222222222,
+      "delta_vs_shuffle": 0.16704388888888888,
+      "delta_vs_total": 0.17145066666666664,
+      "target0_improved_fraction": 0.5916666666666667,
+      "target1_improved_fraction": 0.8013333333333333,
+      "balanced_target_improvement": 0.5916666666666667,
+      "n_train_samples": 6000,
+      "n_eval_samples": 6000
+    }
+  ]
+}

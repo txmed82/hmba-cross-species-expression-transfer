@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local data and large artifacts
+data/
+models/
+*.h5
+*.h5ad
+*.hdf5
+*.zarr
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local secrets/config
+.env
+.env.local
+secrets/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
